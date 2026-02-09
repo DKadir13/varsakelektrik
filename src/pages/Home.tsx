@@ -6,10 +6,9 @@ interface HomeProps {
 
 export default function Home({ onNavigate }: HomeProps) {
   return (
-    <div className="min-h-screen pt-20">
-      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-cyan-500 via-blue-600 to-blue-900 animate-gradientShift"></div>
-        <div className="absolute inset-0 bg-black/20"></div>
+    <div className="min-h-screen pt-32">
+      <section className="relative h-[600px] flex items-center justify-center overflow-hidden bg-gradient-to-b from-blue-900 via-blue-600 to-cyan-500">
+        <div className="absolute inset-0 bg-black/10"></div>
 
         <div className="relative z-10 text-center text-white px-4 animate-fadeInUp">
           <div className="mb-6 flex justify-center">
@@ -39,12 +38,6 @@ export default function Home({ onNavigate }: HomeProps) {
               İletişime Geç
             </button>
           </div>
-        </div>
-
-        <div className="absolute bottom-0 left-0 right-0">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" className="w-full">
-            <path fill="#ffffff" fillOpacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,138.7C960,139,1056,117,1152,106.7C1248,96,1344,96,1392,96L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
-          </svg>
         </div>
       </section>
 

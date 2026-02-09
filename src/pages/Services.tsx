@@ -87,7 +87,7 @@ export default function Services() {
   };
 
   return (
-    <div className="min-h-screen pt-20 bg-gray-50">
+    <div className="min-h-screen pt-32 bg-gray-50">
       <section className="relative py-20 px-4 bg-gradient-to-r from-cyan-600 to-blue-900 text-white">
         <div className="max-w-4xl mx-auto text-center animate-fadeInUp">
           <h1 className="text-5xl font-bold mb-4">Hizmetlerimiz</h1>

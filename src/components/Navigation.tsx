@@ -19,17 +19,13 @@ export default function Navigation({ currentPage, onNavigate }: NavigationProps)
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-cyan-600 to-blue-900 shadow-lg">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-20">
-          <div className="flex items-center space-x-2 cursor-pointer" onClick={() => onNavigate('home')}>
+        <div className="flex justify-between items-center h-32">
+          <div className="flex items-center cursor-pointer" onClick={() => onNavigate('home')}>
             <img
               src="/varsaklogo.png"
               alt="Varsak Elektrik Teknik Logo"
-              className="w-12 h-12 object-contain flex-shrink-0"
+              className="w-32 h-32 object-contain flex-shrink-0"
             />
-            <div>
-              <h1 className="text-white font-bold text-xl">Varsak Elektrik</h1>
-              <p className="text-cyan-100 text-xs">Teknik Servis</p>
-            </div>
           </div>
 
           <div className="hidden md:flex space-x-8">
