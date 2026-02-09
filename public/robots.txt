@@ -1,0 +1,6 @@
+# Varsak Elektrik Teknik - robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap konumu
+Sitemap: https://varsakelektrik.com/sitemap.xml
